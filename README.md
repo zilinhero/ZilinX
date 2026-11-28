@@ -3,6 +3,7 @@
 ![Release](https://img.shields.io/github/v/release/zilinhero/ZilinX)
 ![License](https://img.shields.io/github/license/zilinhero/ZilinX)
 ![Downloads](https://img.shields.io/github/downloads/zilinhero/ZilinX/total)
+[![Telegram](https://img.shields.io/badge/Telegram-Join%20Group-26A5E4?logo=telegram&logoColor=white)](https://t.me/+nNqW6cubF4QxYjUx)
 
 A lightweight Vector / LSPosed module that sets the default video playback speed in X (Twitter) to 2x while preserving native manual speed controls.
 
