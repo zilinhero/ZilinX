@@ -1,0 +1,21 @@
+# Local and generated files
+.gradle/
+.idea/
+**/build/
+local.properties
+*.iml
+*.apk
+*.aab
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+keystore.properties
+signing.properties
+.env
+.env.*
+*.log
+*.hprof
+.DS_Store
+Thumbs.db
