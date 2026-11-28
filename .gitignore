@@ -19,3 +19,12 @@ signing.properties
 *.hprof
 .DS_Store
 Thumbs.db
+
+# Release artifacts and signing files
+/app/release/
+*.apk
+*.aab
+*.jks
+*.keystore
+keystore.properties
+key.properties
