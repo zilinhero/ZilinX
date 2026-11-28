@@ -87,6 +87,19 @@ ZilinX 是一个轻量级 Vector / LSPosed 模块，仅实现一个功能：将 
 
 目前适配 X 12.46.1-prod.01，其他版本不保证兼容。
 
+## Community & Support
+
+Join our Telegram group for:
+
+- Bug reports and troubleshooting
+- Compatibility feedback
+- Module updates and announcements
+- Feature discussions
+
+**[Join the Telegram Group](https://t.me/+nNqW6cubF4QxYjUx)**
+
+欢迎加入 Telegram 交流群，反馈使用问题、交流兼容性情况及获取模块更新消息。
+
 ## License
 
 MIT License.
