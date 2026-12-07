@@ -5,7 +5,7 @@
 ![License](https://img.shields.io/github/license/zilinhero/ZilinX)
 ![GitHub Downloads](https://img.shields.io/github/downloads/zilinhero/ZilinX/total?label=GitHub%20Downloads)
 [![Xposed Downloads](https://img.shields.io/github/downloads/Xposed-Modules-Repo/io.github.zilinhero.zilinx/total?label=Xposed%20Downloads&color=blue)](https://github.com/Xposed-Modules-Repo/io.github.zilinhero.zilinx/releases)
-[![Telegram](https://img.shields.io/badge/Telegram-Join%20Group-26A5E4?logo=telegram&logoColor=white)](https://t.me/+nNqW6cubF4QxYjUx)
+[![Telegram](https://img.shields.io/badge/Telegram-Join%20Group-26A5E4?logo=telegram&logoColor=white)](https://t.me/zilinxx)
 
 A lightweight Vector / LSPosed module that sets the default video playback speed in X (Twitter) to a configurable 1x, 1.25x, 1.5x or 2x (default) while preserving native manual speed controls.
 
