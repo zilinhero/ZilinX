@@ -5,6 +5,7 @@ import android.content.SharedPreferences;
 final class SpeedSettings {
     static final String LOCAL = "settings";
     static final String GROUP = "playback";
+    static final String RESCAN = "rescan_token";
     static final String KEY = "speed_percent";
     static final int DEFAULT = 200;
     static int read(SharedPreferences prefs) {

@@ -39,7 +39,7 @@ public final class MainActivity extends Activity {
         LinearLayout.LayoutParams iconParams = new LinearLayout.LayoutParams(dp(64), dp(64)); iconParams.setMarginEnd(dp(16)); header.addView(icon, iconParams);
         LinearLayout heading = new LinearLayout(this); heading.setOrientation(LinearLayout.VERTICAL);
         TextView title = text("ZilinX", 30); title.setTypeface(null, Typeface.BOLD); heading.addView(title);
-        heading.addView(text("视频播放增强 · 2.0.0", 14)); header.addView(heading); root.addView(header);
+        heading.addView(text("视频播放增强 · 3.0.0", 14)); header.addView(heading); root.addView(header);
         section(root, "默认播放速度");
         SharedPreferences prefs = getSharedPreferences(SpeedSettings.LOCAL, MODE_PRIVATE);
         RadioGroup group = new RadioGroup(this); group.setOrientation(RadioGroup.VERTICAL);
@@ -71,8 +71,20 @@ public final class MainActivity extends Activity {
         section(root, "框架连接");
         status = text("正在连接…", 14); root.addView(status);
         Button retry = new Button(this); retry.setText("重新同步设置"); retry.setOnClickListener(v -> ((ModuleApp)getApplication()).sync()); root.addView(retry);
+        section(root, "动态兼容");
+        TextView compat = text("正在读取 X 版本…", 14); root.addView(compat);
+        try {
+            android.content.pm.PackageInfo x = getPackageManager().getPackageInfo("com.twitter.android", 0);
+            compat.setText("X " + x.versionName + " (" + x.getLongVersionCode() + ")\n适配方式：动态识别 / 本地缓存");
+        } catch (PackageManager.NameNotFoundException e) { compat.setText("未检测到当前空间的 X"); }
+        root.addView(text("实际 Hook 状态以 X 启动日志为准。无法安全匹配时保持原生行为。", 14));
+        Button rescan = new Button(this); rescan.setText("下次启动重新扫描"); root.addView(rescan);
+        rescan.setOnClickListener(v -> {
+            ((ModuleApp)getApplication()).requestRescan();
+            Toast.makeText(this, "已请求重新扫描，请确认设置已同步后重启 X", Toast.LENGTH_LONG).show();
+        });
         section(root, "关于");
-        root.addView(text("ZilinX 2.0.0\n支持 X 12.46.1 / 12.48.1\ngithub.com/zilinhero/ZilinX", 14));
+        root.addView(text("ZilinX 3.0.0\n动态适配，修改设置后需重启 X\ngithub.com/zilinhero/ZilinX", 14));
     }
     private ComponentName alias() { return new ComponentName(this, getPackageName()+".LauncherAlias"); }
     private boolean isHidden() { return getPackageManager().getComponentEnabledSetting(alias()) != PackageManager.COMPONENT_ENABLED_STATE_ENABLED; }

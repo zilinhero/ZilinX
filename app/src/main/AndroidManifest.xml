@@ -1,4 +1,5 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <queries><package android:name="com.twitter.android" /></queries>
     <application android:name=".ModuleApp" android:label="ZilinX" android:description="@string/module_description" android:allowBackup="false" android:hasCode="true" android:icon="@mipmap/ic_launcher" android:theme="@android:style/Theme.Material.Light.NoActionBar">
         <activity android:name=".MainActivity" android:exported="true">
             <intent-filter>

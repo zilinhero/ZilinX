@@ -1,5 +1,16 @@
 # Changelog
 
+## 3.0.0
+
+- Replace fixed profiles with dynamic DEX discovery and conservative bytecode verification.
+- Cache verified targets locally and invalidate on build changes or manual rescan.
+- Preserve timeline, video viewer and native manual speed controls.
+- Fix timeline asynchronous callback default-speed handling.
+- Display installed X version and offer a rescan request.
+- Remove temporary playback tracing hooks and verbose logs.
+- Keep native behavior when reliable matching fails.
+- No new network permissions or third-party scanner dependencies.
+
 ## 2.0.0
 
 - Add a settings screen with four native default playback speeds (1x, 1.25x, 1.5x, 2x).

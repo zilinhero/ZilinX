@@ -28,12 +28,17 @@ public final class ModuleApp extends Application implements XposedServiceHelper.
     }
     void attach(MainActivity value) { activity = new WeakReference<>(value); notifyActivity(); }
     void detach(MainActivity value) { if (activity.get() == value) activity.clear(); }
+    void requestRescan() {
+        getSharedPreferences(SpeedSettings.LOCAL, MODE_PRIVATE).edit().putString(SpeedSettings.RESCAN, java.util.UUID.randomUUID().toString()).apply();
+        sync();
+    }
     void sync() {
         XposedService current = service;
         if (current == null) { status = "框架未连接，设置保存在本机，连接后同步"; notifyActivity(); return; }
         try {
             int percent = SpeedSettings.read(getSharedPreferences(SpeedSettings.LOCAL, MODE_PRIVATE));
-            boolean ok = current.getRemotePreferences(SpeedSettings.GROUP).edit().putInt(SpeedSettings.KEY, percent).commit();
+            String token = getSharedPreferences(SpeedSettings.LOCAL, MODE_PRIVATE).getString(SpeedSettings.RESCAN, "");
+            boolean ok = current.getRemotePreferences(SpeedSettings.GROUP).edit().putInt(SpeedSettings.KEY, percent).putString(SpeedSettings.RESCAN, token).commit();
             status = ok ? "已同步 · 重启 X 后生效" : "同步失败，请重试";
             Log.i("ZilinX", "SETTINGS_SYNC percent=" + percent + " ok=" + ok);
         } catch (Throwable e) { status = "同步失败，请检查框架并重试"; Log.w("ZilinX", "SETTINGS_SYNC_FAILED", e); }
