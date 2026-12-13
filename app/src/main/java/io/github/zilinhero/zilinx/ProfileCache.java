@@ -8,7 +8,7 @@ import java.util.zip.*;
 
 /** Local, versioned cache of verified DEX descriptors, never of user settings. */
 final class ProfileCache {
-    private static final int SCHEMA=1, MAGIC=0x5a584334;
+    private static final int SCHEMA=2, MAGIC=0x5a584334;
     static String fingerprint(String[] paths) throws Exception {
         // Central-directory DEX CRC/size plus APK file metadata. No full APK hashing on startup.
         MessageDigest md=MessageDigest.getInstance("SHA-256");

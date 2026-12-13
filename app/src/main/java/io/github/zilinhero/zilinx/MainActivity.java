@@ -39,7 +39,7 @@ public final class MainActivity extends Activity {
         LinearLayout.LayoutParams iconParams = new LinearLayout.LayoutParams(dp(64), dp(64)); iconParams.setMarginEnd(dp(16)); header.addView(icon, iconParams);
         LinearLayout heading = new LinearLayout(this); heading.setOrientation(LinearLayout.VERTICAL);
         TextView title = text("ZilinX", 30); title.setTypeface(null, Typeface.BOLD); heading.addView(title);
-        heading.addView(text("视频播放增强 · 3.0.0", 14)); header.addView(heading); root.addView(header);
+        heading.addView(text("视频播放增强 · 3.1.0", 14)); header.addView(heading); root.addView(header);
         section(root, "默认播放速度");
         SharedPreferences prefs = getSharedPreferences(SpeedSettings.LOCAL, MODE_PRIVATE);
         RadioGroup group = new RadioGroup(this); group.setOrientation(RadioGroup.VERTICAL);
@@ -84,7 +84,7 @@ public final class MainActivity extends Activity {
             Toast.makeText(this, "已请求重新扫描，请确认设置已同步后重启 X", Toast.LENGTH_LONG).show();
         });
         section(root, "关于");
-        root.addView(text("ZilinX 3.0.0\n动态适配，修改设置后需重启 X\ngithub.com/zilinhero/ZilinX", 14));
+        root.addView(text("ZilinX 3.1.0\n动态适配，修改设置后需重启 X\ngithub.com/zilinhero/ZilinX", 14));
     }
     private ComponentName alias() { return new ComponentName(this, getPackageName()+".LauncherAlias"); }
     private boolean isHidden() { return getPackageManager().getComponentEnabledSetting(alias()) != PackageManager.COMPONENT_ENABLED_STATE_ENABLED; }

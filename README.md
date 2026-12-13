@@ -26,10 +26,10 @@ A lightweight Vector / LSPosed module that sets the default video playback speed
 
 | Item | Details |
 |---|---|
-| Module version | 3.0.0 |
+| Module version | 3.1.0 |
 | Target app | X (Twitter) |
 | Target package | com.twitter.android |
-| Compatibility | Dynamic matching; December 7, 2026 supplied X build device-tested during development; 12.48.1 offline verified |
+| Compatibility | X 12.51.0-prod.01 (312510001) device-tested in Phases 4 and 5; two preceding supplied builds offline verified |
 | Tested device | Google Pixel 9 Pro |
 | Tested OS | Android 17 |
 | Tested framework | Vector |
@@ -38,7 +38,7 @@ A lightweight Vector / LSPosed module that sets the default video playback speed
 
 Requires Vector or an LSPosed framework compatible with modern libxposed API 102.
 
-ZilinX discovers playback targets using conservative DEX structure and bytecode checks, then validates runtime types. Verified targets are cached locally per APK build and rescan token. Unknown or ambiguous layouts retain native behavior. Future X updates are not guaranteed to work. X 12.46.1 is not verified with the dynamic scanner. The final release build requires a final device smoke test.
+ZilinX discovers playback targets using conservative DEX structure and local instruction patterns, then validates runtime types. Version 3.1.0 accepts variable configuration argument counts, derives the mask position from the verified constructor, and discovers viewer state assignment and repository calls without fixed total method lengths. The persistent settings check still depends on a specific layout. Cache schema 2 replaces schema 1. Verified targets are cached locally per APK build and rescan token. Unknown or ambiguous layouts retain native behavior. Future X updates are not guaranteed to work. X 12.46.1 is not verified with the dynamic scanner. The final release build requires a final device smoke test.
 
 ## Installation
 
@@ -93,7 +93,7 @@ ZilinX 是一个轻量级 Vector / LSPosed 模块，仅实现一个功能：将 
 
 需要支持现代 libxposed API 102 的框架。
 
-3.0.0 使用 DEX 结构与字节码特征动态定位播放入口，并进行反射校验；识别结果按 APK 构建及重新扫描令牌缓存。2026 年 12 月 7 日提供的新版 X 已通过开发阶段真机验收，12.48.1 已离线验证，12.46.1 尚未使用动态扫描器验证。未来版本不保证兼容；无可靠匹配时保留原生行为。正式版 APK 仍需最终真机回归测试。
+3.1.0 使用 DEX 结构与局部指令特征动态定位播放入口，并进行反射校验。配置参数数量和 Mask 索引动态确定，视频状态及仓库调用不再依赖固定方法总长度；持久配置仍有固定结构限制。缓存升级至 Schema 2。X 12.51.0-prod.01（312510001）已通过 Phase 4 和 Phase 5 真机验收，前两个提供的构建通过离线验证，尚未重新真机测试。12.46.1 尚未使用动态扫描器验证。未来版本不保证兼容；无可靠匹配时保留原生行为。正式版 APK 仍需最终真机回归测试。
 
 ## Community & Support
 

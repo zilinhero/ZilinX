@@ -1,0 +1,10 @@
+PASS Lcom/x/media/playback/m0; args=19 speedIndex=3 maskIndex=18 viewer=Lcom/x/media/u0;.e repo=Lcom/x/media/playback/settings/persistent/c; cache=round-trip
+PASS Lcom/x/media/playback/n0; args=19 speedIndex=3 maskIndex=18 viewer=Lcom/x/media/v0;.e repo=Lcom/x/media/playback/settings/persistent/c; cache=round-trip
+PASS Lcom/x/media/playback/s0; args=22 speedIndex=3 maskIndex=21 viewer=Lcom/x/media/a1;.e repo=Lcom/x/media/playback/settings/persistent/c; cache=round-trip
+PASS manual rescan token
+PASS schema 1 rejected
+PASS corrupt cache rejected
+PASS ambiguous profile, invalid mask type, missing repository rejected
+PASS 8 synthetic playback-context tests (not device audio tests)
+PASS Java syntax: 10 files
+PASS all app files unchanged except version labels and versionCode; XML parse; no declared permissions; X-only scope; no signing artifacts

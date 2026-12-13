@@ -1,5 +1,15 @@
 # Changelog
 
+## 3.1.0
+
+- Improve dynamic DEX discovery for X 12.51.0-prod.01 (312510001).
+- Support variable playback configuration constructor lengths and derive the mask index from the verified signature.
+- Discover viewer state assignments and repository calls using local instruction patterns rather than fixed total method lengths.
+- Upgrade verified profile cache to schema 2; invalidate older caches automatically.
+- Preserve native manual speed controls, local-only processing and fail-closed behavior.
+- Verify all three supplied APK builds offline; device playback and all three hook application paths verified on 12.51.0 in Phase 5.
+- Future builds are not guaranteed compatible.
+
 ## 3.0.0
 
 - Replace fixed profiles with dynamic DEX discovery and conservative bytecode verification.

@@ -6,8 +6,8 @@ android {
         applicationId = "io.github.zilinhero.zilinx"
         minSdk = 32
         targetSdk = 36
-        versionCode = 17
-        versionName = "3.0.0"
+        versionCode = 22
+        versionName = "3.1.0"
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
